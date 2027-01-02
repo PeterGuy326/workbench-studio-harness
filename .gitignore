@@ -20,3 +20,7 @@ local/
 *.pem
 *.key
 *.zip
+
+# pstack overnight audit trail (local only)
+decisions.tsv
+.audit/
